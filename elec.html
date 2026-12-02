@@ -17,11 +17,7 @@
             --table-stripe: #232736;
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -33,302 +29,150 @@
             background-attachment: fixed;
         }
 
-        .container {
-            max-width: 950px;
-            margin: 0 auto;
-        }
+        .container { max-width: 1050px; margin: 0 auto; }
 
-        h1, h2, h3, h4 {
-            color: #ffffff;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
+        h1, h2, h3, h4 { color: #ffffff; font-weight: 700; margin-bottom: 1rem; }
 
         h1 {
-            font-size: 2.5rem;
-            text-align: center;
+            font-size: 2.5rem; text-align: center;
             background: linear-gradient(90deg, var(--accent-gold), #fbbf24);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 0.5rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 1px;
         }
 
         h2 {
-            font-size: 1.8rem;
-            border-bottom: 2px solid var(--accent-purple);
-            padding-bottom: 0.5rem;
-            margin-top: 2.5rem;
-            margin-bottom: 1.5rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
+            font-size: 1.8rem; border-bottom: 2px solid var(--accent-purple);
+            padding-bottom: 0.5rem; margin-top: 2.5rem; margin-bottom: 1.5rem;
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
         }
 
-        h3 {
-            font-size: 1.3rem;
-            color: var(--accent-gold);
-            margin-top: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        p {
-            margin-bottom: 1rem;
-        }
-
-        strong {
-            color: #ffffff;
-        }
+        h3 { font-size: 1.3rem; color: var(--accent-gold); margin-top: 1.5rem; margin-bottom: 1rem; }
+        p { margin-bottom: 1rem; }
+        strong { color: #ffffff; }
 
         .header-subtitle {
-            text-align: center;
-            color: var(--accent-purple);
-            font-weight: 600;
-            font-size: 1.1rem;
-            margin-bottom: 3rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
+            text-align: center; color: var(--accent-purple); font-weight: 600;
+            font-size: 1.1rem; margin-bottom: 3rem; letter-spacing: 2px; text-transform: uppercase;
         }
 
         .card {
-            background-color: var(--card-bg);
-            border-radius: 12px;
-            padding: 25px 30px;
-            margin-bottom: 2rem;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+            background-color: var(--card-bg); border-radius: 12px; padding: 25px 30px;
+            margin-bottom: 2rem; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
             border: 1px solid var(--border-color);
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-
         .card:hover {
             transform: translateY(-2px);
             box-shadow: 0 15px 30px rgba(139, 92, 246, 0.1);
             border-color: rgba(139, 92, 246, 0.4);
         }
 
-        ul, ol {
-            padding-left: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        li {
-            margin-bottom: 0.75rem;
-        }
-
-        li::marker {
-            color: var(--accent-gold);
-            font-weight: bold;
-        }
-
-        .image-placeholder {
-            width: 100%;
-            background-color: #121420;
-            border: 2px dashed var(--border-color);
-            border-radius: 8px;
-            padding: 40px 20px;
-            text-align: center;
-            color: var(--text-muted);
-            margin: 1.5rem 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 200px;
-        }
-
-        .image-placeholder svg {
-            width: 48px;
-            height: 48px;
-            margin-bottom: 10px;
-            fill: var(--accent-purple);
-            opacity: 0.7;
-        }
-
-        .image-caption {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            text-align: center;
-            margin-top: 0.5rem;
-            font-style: italic;
-        }
+        ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+        li { margin-bottom: 0.75rem; }
+        li::marker { color: var(--accent-gold); font-weight: bold; }
 
         .table-responsive {
-            overflow-x: auto;
-            margin-bottom: 1.5rem;
-            border-radius: 8px;
+            overflow-x: auto; margin-bottom: 1.5rem; border-radius: 8px;
             border: 1px solid var(--border-color);
         }
 
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-            font-size: 0.95rem;
-        }
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem; }
 
         th {
-            background-color: #1f2233;
-            color: var(--accent-gold);
-            padding: 12px 15px;
-            font-weight: 600;
-            border-bottom: 2px solid var(--border-color);
-            white-space: nowrap;
+            background-color: #1f2233; color: var(--accent-gold); padding: 12px 15px;
+            font-weight: 600; border-bottom: 2px solid var(--border-color); white-space: nowrap;
         }
 
-        td {
-            padding: 12px 15px;
-            border-bottom: 1px solid var(--border-color);
-            vertical-align: top;
-        }
-
-        tr:nth-child(even) {
-            background-color: var(--table-stripe);
-        }
-
-        tr:hover {
-            background-color: rgba(139, 92, 246, 0.1);
-        }
+        td { padding: 12px 15px; border-bottom: 1px solid var(--border-color); vertical-align: top; }
+        tr:nth-child(even) { background-color: var(--table-stripe); }
+        tr:hover { background-color: rgba(139, 92, 246, 0.1); }
 
         .badge {
-            display: inline-block;
-            background: rgba(245, 158, 11, 0.2);
-            color: var(--accent-gold);
-            padding: 2px 8px;
-            border-radius: 4px;
-            font-weight: bold;
-            font-size: 0.9em;
+            display: inline-block; background: rgba(245, 158, 11, 0.2); color: var(--accent-gold);
+            padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.85em;
             border: 1px solid rgba(245, 158, 11, 0.3);
         }
 
         .important-note {
             background: linear-gradient(90deg, rgba(139, 92, 246, 0.15) 0%, rgba(26, 29, 45, 1) 100%);
-            border-left: 4px solid var(--accent-purple);
-            padding: 20px;
-            border-radius: 0 8px 8px 0;
-            margin: 2rem 0;
+            border-left: 4px solid var(--accent-purple); padding: 20px;
+            border-radius: 0 8px 8px 0; margin: 2rem 0;
         }
 
         .phase-box {
-            background-color: rgba(255, 255, 255, 0.03);
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 1.5rem;
-            border-left: 4px solid var(--accent-green);
+            background-color: rgba(255, 255, 255, 0.03); border-radius: 8px;
+            padding: 20px; margin-bottom: 1.5rem; border-left: 4px solid var(--accent-green);
         }
+        .phase-box h3 { margin-top: 0; color: var(--accent-green); }
+        .phase-box.alpha { border-left-color: var(--accent-gold); }
+        .phase-box.alpha h3 { color: var(--accent-gold); }
+        .phase-box.bravo { border-left-color: var(--accent-purple); }
+        .phase-box.bravo h3 { color: var(--accent-purple); }
 
-        .phase-box h3 {
-            margin-top: 0;
-            color: var(--accent-green);
-        }
+        .highlight-text { color: var(--accent-gold); font-weight: bold; }
 
-        .phase-box.alpha {
-            border-left-color: var(--accent-gold);
-        }
-        .phase-box.alpha h3 {
-            color: var(--accent-gold);
-        }
-        .phase-box.bravo {
-            border-left-color: var(--accent-purple);
-        }
-        .phase-box.bravo h3 {
-            color: var(--accent-purple);
-        }
-
-        .highlight-text {
-            color: var(--accent-gold);
-            font-weight: bold;
-        }
-
-        .emoji-icon {
-            font-size: 1.5rem;
-            margin-right: 10px;
-            vertical-align: middle;
-        }
-
-        /* ── Player names (editable) ── */
         .player-name {
-            color: var(--accent-gold);
-            font-weight: 600;
+            color: var(--accent-gold); font-weight: 600;
             border-bottom: 1px dotted rgba(245, 158, 11, 0.5);
-            cursor: help;
-            transition: color 0.2s ease, border-color 0.2s ease;
+            cursor: help; transition: color 0.2s ease, border-color 0.2s ease;
         }
-        .player-name:hover {
-            color: #fbbf24;
-            border-bottom-color: #fbbf24;
-        }
+        .player-name:hover { color: #fbbf24; border-bottom-color: #fbbf24; }
 
-        /* ── Participants inputs ── */
         .participants-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
-            gap: 14px;
-            margin-top: 1.5rem;
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+            gap: 14px; margin-top: 1.5rem;
         }
-
-        .input-group {
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-
+        .input-group { display: flex; flex-direction: column; gap: 5px; }
         .input-group label {
-            font-size: 0.72rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            font-weight: 600;
+            font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;
+            letter-spacing: 1px; font-weight: 600;
         }
-
         .player-input {
-            background-color: #121420;
-            border: 1px solid var(--border-color);
-            border-radius: 6px;
-            padding: 8px 12px;
-            color: #ffffff;
-            font-family: inherit;
-            font-size: 0.95rem;
+            background-color: #121420; border: 1px solid var(--border-color); border-radius: 6px;
+            padding: 8px 12px; color: #ffffff; font-family: inherit; font-size: 0.95rem;
             transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
-
         .player-input:focus {
-            outline: none;
-            border-color: var(--accent-gold);
+            outline: none; border-color: var(--accent-gold);
             box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
         }
-
-        .player-input::placeholder {
-            color: #4b5563;
-        }
+        .player-input::placeholder { color: #4b5563; }
 
         .participant-hint {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            margin-bottom: 0.5rem;
-            font-style: italic;
+            font-size: 0.85rem; color: var(--text-muted);
+            margin-bottom: 0.5rem; font-style: italic;
         }
 
         .reset-btn {
-            background: rgba(139, 92, 246, 0.15);
-            color: var(--accent-purple);
-            border: 1px solid rgba(139, 92, 246, 0.4);
-            padding: 10px 18px;
-            border-radius: 8px;
-            font: inherit;
-            font-weight: 600;
-            cursor: pointer;
+            background: rgba(139, 92, 246, 0.15); color: var(--accent-purple);
+            border: 1px solid rgba(139, 92, 246, 0.4); padding: 10px 18px;
+            border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer;
             transition: background 0.2s;
         }
-        .reset-btn:hover {
-            background: rgba(139, 92, 246, 0.3);
+        .reset-btn:hover { background: rgba(139, 92, 246, 0.3); }
+
+        /* ── Priority tables ── */
+        .priority-cell { min-width: 175px; }
+        .priority-cell ol { margin: 0; padding-left: 1.15rem; }
+        .priority-cell li { margin-bottom: 0.2rem; font-size: 0.86rem; line-height: 1.4; }
+
+        .role-note {
+            font-size: 0.85rem; color: var(--text-muted); font-style: italic;
+            margin-top: -0.6rem; margin-bottom: 1rem;
+        }
+
+        .level-badge {
+            display: inline-block; background: rgba(139, 92, 246, 0.18);
+            color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.35);
+            padding: 0 7px; border-radius: 4px; font-size: 0.78em;
+            font-weight: 700; margin-left: 4px; vertical-align: middle;
         }
 
         @media (max-width: 600px) {
             h1 { font-size: 1.8rem; }
             h2 { font-size: 1.4rem; }
             .card { padding: 15px; }
-            table { font-size: 0.85rem; }
+            table { font-size: 0.82rem; }
             th, td { padding: 8px 10px; }
             .participants-grid { grid-template-columns: 1fr 1fr; }
         }
@@ -356,7 +200,7 @@
             <li><strong>Лагеря с травами:</strong> появляются с 13-й минуты — сбор трав приносит очки без прямого боя.</li>
         </ul>
 
-        <img src="1.png" style="width:100%; border-radius:8px;" alt="...">
+        <img src="map_elec.png" style="width:100%; border-radius:8px;" alt="Строения на карте">
     </div>
 
     <!-- ═══════════════════════════════════════════════════════
@@ -367,7 +211,7 @@
         <p>Порядок захвата по важности и темпам открытия (номера приоритета):</p>
         <ol>
             <li><strong>Наблюдательный пункт</strong> — брать первым (+10% ко всем очкам альянса).</li>
-            <li><strong>Врата миграции</strong> — сразу после, ради мобильности (-50% перезарядки перемещения).</li>
+            <li><strong>Врата миграции</strong> — сразу после, ради мобильности (−50% перезарядки перемещения).</li>
             <li><strong>Алхимическая мастерская у своего входа</strong> — «якорь» и стабильный источник очков.</li>
             <li><strong>Замок эликсира</strong> — с 10-й минуты главная концентрация сил (48/32).</li>
             <li><strong>Реликвии войны / Проклятый алтарь</strong> — баф/дебаф, берут ради контроля над Замком.</li>
@@ -375,8 +219,7 @@
             <li><strong>Лагеря с травами</strong> (с 13-й минуты) — очки без боя.</li>
         </ol>
 
-        <img src="2.jpg" style="width:100%; border-radius:8px;" alt="...">
-    </div>
+        </div>
 
     <!-- ═══════════════════════════════════════════════════════
          РАЗДЕЛ 3: Тактика
@@ -386,7 +229,7 @@
         <p>Строим бой по принципу темпа и мобильности:</p>
         <ul>
             <li><strong>1. Сначала темп, потом очки.</strong> Захватите Наблюдательный пункт и Врата миграции, чтобы получить множитель очков и скорость перемещения. Без этого нас будут переигрывать по всей карте.</li>
-            <li><strong>2. Проверка боем.</strong> Более слабые, отправляйте слабые походы первыми. Так вы проверите, стоит ли у врага защита, и не сольёте сильный марш впустую.</li>
+            <li><strong>2. Проверка боем.</strong> Более слабые отправляют слабые походы первыми. Так вы проверите, стоит ли у врага защита, и не сольёте сильный марш впустую.</li>
             <li><strong>3. Не защищайтесь всеми силами.</strong> Против заведомо более сильного противника лучше снять защиту и сохранить войска, чем отдать их в мясорубке. Основной отряд включайте в оборону только против равного или слабого врага.</li>
             <li><strong>4. Сбор трав (с 13-й минуты).</strong> На карте появляются лагеря с травами. Отправляйте туда отряды (можно слабых), чтобы получать очки без прямого боя.</li>
         </ul>
@@ -403,7 +246,7 @@
             <p>Нельзя просто стоять на точке. Ваша задача — взять здания, которые дают максимальный стартовый разгон.</p>
             <ol>
                 <li><strong>Наблюдательный пункт</strong> — брать первым, +10% ко всем очкам.</li>
-                <li><strong>Врата миграции</strong> — критично для контроля, -50% перезарядки перемещения.</li>
+                <li><strong>Врата миграции</strong> — критично для контроля, −50% перезарядки перемещения.</li>
                 <li><strong>Алхимическая мастерская у своего входа</strong> — «якорь» и много очков. <em>Не оставляйте их без защиты.</em></li>
             </ol>
         </div>
@@ -443,29 +286,29 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>0–1 мин</strong></td>
-                        <td>Защитники Обсерватории: <span class="player-name" data-player="pl6">kittt777</span>, <span class="player-name" data-player="pl7">Djonny98</span></td>
+                        <td><strong>0–2 мин</strong></td>
+                        <td>Защитники Обсерватории: <span class="player-name" data-player="pl6">kittt777</span>, <span class="player-name" data-player="pl7">Defibrillator360</span></td>
                         <td>Немедленно захватывают Наблюдательный пункт. Это приоритет №1, чтобы включить множитель очков для всего альянса.</td>
                     </tr>
                     <tr>
                         <td><strong>0–2 мин</strong></td>
-                        <td>Захватчики Врат миграции: <span class="player-name" data-player="pl12">FrostmourneV2</span>, <span class="player-name" data-player="pl13">Aanutka89</span></td>
+                        <td>Захватчики Врат миграции: <span class="player-name" data-player="pl11">Gaber</span>, <span class="player-name" data-player="pl12">Aanutka89</span></td>
                         <td>Сразу идут на Врата миграции. Контроль над ними даёт скорость перемещения, без которой альянс будет проигрывать по карте.</td>
                     </tr>
                     <tr>
-                        <td><strong>1–5 мин</strong></td>
-                        <td>Контроль мастерских: <span class="player-name" data-player="pl14">artemsaibel</span>, <span class="player-name" data-player="pl15">YanaYa</span></td>
+                        <td><strong>0–2 мин</strong></td>
+                        <td>Контроль мастерских: <span class="player-name" data-player="pl13">LAPYlllKA</span>, <span class="player-name" data-player="pl14">YanaYa</span></td>
                         <td>Занимают Алхимическую мастерскую у своего входа. Это стабильный источник очков и «якорь», который нельзя оставлять без защиты.</td>
                     </tr>
                     <tr>
                         <td><strong>2–10 мин</strong></td>
-                        <td>Тяжёлые штурмовики: <span class="player-name" data-player="pl2">LFendeR</span>, <span class="player-name" data-player="pl3">Vadyxa</span>, <span class="player-name" data-player="pl4">Ольгинья</span>, <span class="player-name" data-player="pl5">faker2k</span></td>
+                        <td>Тяжёлые штурмовики: <span class="player-name" data-player="pl2">Vadyxa</span>, <span class="player-name" data-player="pl3">Tihyi</span>, <span class="player-name" data-player="pl4">faker2k</span>, <span class="player-name" data-player="pl5">Aleks026</span></td>
                         <td>Ядро атаки. Начинают давление на центральные точки и мастерские противника, чтобы не дать врагу набрать очки. Не распыляются, а готовятся к рывку на Замок.</td>
                     </tr>
                     <tr>
                         <td><strong>Постоянно</strong></td>
-                        <td>Ротация / Поддержка: <span class="player-name" data-player="pl8">ЧумаВой</span>, <span class="player-name" data-player="pl9">Anchorro</span>, <span class="player-name" data-player="pl10">Murchik-mur-mur</span></td>
-                        <td>Помогают там, где начинается самая жаркая борьба, или мешают врагу на соседних точках. Действуют как «скорая помощь» для Альфы и Браво.</td>
+                        <td>Ротация / Поддержка: <span class="player-name" data-player="pl8">Masia78</span>, <span class="player-name" data-player="pl9">Bogdan11Rus</span>, <span class="player-name" data-player="pl10">Murchik-mur-mur</span></td>
+                        <td>Помогают там, где начинается самая жаркая борьба, или мешают врагу на соседних точках. Действуют как «скорая помощь» для центра и флангов.</td>
                     </tr>
                 </tbody>
             </table>
@@ -486,13 +329,13 @@
                     </tr>
                     <tr>
                         <td><strong>10:00+</strong></td>
-                        <td>Фланговые рейдеры: <span class="player-name" data-player="pl19">LAPYlllKA</span>, <span class="player-name" data-player="pl20">Mara19Dr</span></td>
+                        <td>Фланговые рейдеры: <span class="player-name" data-player="pl18">Amik99</span>, <span class="player-name" data-player="pl19">Ninyka</span>, <span class="player-name" data-player="pl20">FrostmourneV2</span></td>
                         <td>Пока основные силы врага стягиваются к Замку, атакуют вражеские мастерские или лечебные палатки, чтобы ослабить его тыл.</td>
                     </tr>
                     <tr>
                         <td><strong>10:00+</strong></td>
-                        <td>Лидер «Браво»: <span class="player-name" data-player="pl11">SharlottaSha</span></td>
-                        <td>Следит за флангами и появлением угроз. Если враг давит на Замок, может перебросить часть «Браво» на помощь «Альфе».</td>
+                        <td>Связь «Браво» ↔ «Альфа»: <span class="player-name" data-player="pl12">Aanutka89</span> <span class="level-badge">8.1</span> — старший по уровню в «Браво»</td>
+                        <td>Держит связь с <span class="player-name" data-player="pl1">adom</span>, следит за флангами и появлением угроз. Если враг давит на Замок, передаёт приказ фланговым рейдерам идти на помощь центру.</td>
                     </tr>
                     <tr>
                         <td><strong>10–13 мин</strong></td>
@@ -513,7 +356,7 @@
                 <tbody>
                     <tr>
                         <td><strong>13:00</strong></td>
-                        <td>Сборщики трав: <span class="player-name" data-player="pl16">Defibrillator360</span>, <span class="player-name" data-player="pl17">Graber</span>, <span class="player-name" data-player="pl18">TheMadDoctor26</span></td>
+                        <td>Сборщики трав: <span class="player-name" data-player="pl15">Сарториус</span>, <span class="player-name" data-player="pl16">TheMadDoctor26</span>, <span class="player-name" data-player="pl17">MrKritik</span></td>
                         <td>В лагерях появляются травы. Отправляются на сбор, чтобы приносить очки без прямого боя и без риска потерять ключевые точки.</td>
                     </tr>
                     <tr>
@@ -544,48 +387,43 @@
     </div>
 
     <!-- ═══════════════════════════════════════════════════════
-         РАЗДЕЛ 7: Распределение ролей
+         РАЗДЕЛ 7: Распределение ролей (без лидера «Браво»)
     ═══════════════════════════════════════════════════════ -->
     <div class="card">
         <h2>👥 Распределение ролей: 20 бойцов</h2>
-        <p>Бой часто идёт на двух фронтах (две группы по 10 человек), поэтому состав делится на две тактические группы — «Альфа» и «Браво» — плюс два свободных агента.</p>
+        <p>Бой часто идёт на двух фронтах, поэтому состав делится на две тактические группы — «Альфа» и «Браво». <strong>Лидер только один — <span class="player-name" data-player="pl1">adom</span>.</strong> Отдельного лидера у «Браво» нет: группа работает по приоритетам, а связь с центром держит <span class="player-name" data-player="pl12">Aanutka89</span> — старший по уровню в «Браво».</p>
 
         <h3>Группа «Альфа» (10 человек): главный удар и контроль центра</h3>
         <p>Отвечает за захват и удержание Замка эликсира и Наблюдательного пункта — самых важных объектов по очкам и множителю.</p>
-        
+
         <div class="table-responsive">
             <table>
                 <thead>
-                    <tr>
-                        <th>Роль</th>
-                        <th>Кол-во</th>
-                        <th>Состав</th>
-                        <th>Задача и позиция</th>
-                    </tr>
+                    <tr><th>Роль</th><th>Кол-во</th><th>Состав</th><th>Задача и позиция</th></tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td><strong>Лидер группы (R4/R5)</strong></td>
                         <td>1</td>
-                        <td><span class="player-name" data-player="pl1">adom</span></td>
-                        <td>Координирует «Альфу», решает о переброске сил на Замок или Обсерваторию; должен быть в центре событий.</td>
+                        <td><span class="player-name" data-player="pl1">adom</span> <span class="level-badge">9.8</span></td>
+                        <td>Единственный лидер альянса. Координирует «Альфу», решает о переброске сил на Замок или Обсерваторию; держит связь с «Браво» через Aanutka89.</td>
                     </tr>
                     <tr>
                         <td><strong>Тяжёлые штурмовики (Main Force)</strong></td>
                         <td>4</td>
-                        <td><span class="player-name" data-player="pl2">LFendeR</span>, <span class="player-name" data-player="pl3">Vadyxa</span>, <span class="player-name" data-player="pl4">Ольгинья</span>, <span class="player-name" data-player="pl5">faker2k</span></td>
-                        <td>Ядро атаки на Замок эликсира. Заходят первыми, ломают защиту, удерживают здание.</td>
+                        <td><span class="player-name" data-player="pl2">Vadyxa</span> <span class="level-badge">5.85</span>, <span class="player-name" data-player="pl3">Tihyi</span> <span class="level-badge">8.7</span>, <span class="player-name" data-player="pl4">faker2k</span> <span class="level-badge">9.9</span>, <span class="player-name" data-player="pl5">Aleks026</span> <span class="level-badge">6.6</span></td>
+                        <td>Ядро атаки на Замок эликсира. Заходят первыми, ломают защиту, удерживают здание. faker2k и Tihyi — ударное ядро, Vadyxa и Aleks026 — поддержка и удержание.</td>
                     </tr>
                     <tr>
                         <td><strong>Защитники Обсерватории</strong></td>
                         <td>2</td>
-                        <td><span class="player-name" data-player="pl6">kittt777</span>, <span class="player-name" data-player="pl7">Djonny98</span></td>
+                        <td><span class="player-name" data-player="pl6">kittt777</span> <span class="level-badge">7.1</span>, <span class="player-name" data-player="pl7">Defibrillator360</span> <span class="level-badge">6.41</span></td>
                         <td>Захватывают Наблюдательный пункт на первой минуте и удерживают его (+10% к очкам).</td>
                     </tr>
                     <tr>
                         <td><strong>Ротация / Поддержка</strong></td>
                         <td>3</td>
-                        <td><span class="player-name" data-player="pl8">ЧумаВой</span>, <span class="player-name" data-player="pl9">Anchorro</span>, <span class="player-name" data-player="pl10">Murchik-mur-mur</span></td>
+                        <td><span class="player-name" data-player="pl8">Masia78</span> <span class="level-badge">5.7</span>, <span class="player-name" data-player="pl9">Bogdan11Rus</span> <span class="level-badge">7.45</span>, <span class="player-name" data-player="pl10">Murchik-mur-mur</span> <span class="level-badge">6.2</span></td>
                         <td>Помогают там, где идёт самая жаркая борьба, или мешают врагу на соседних точках.</td>
                     </tr>
                 </tbody>
@@ -593,47 +431,36 @@
         </div>
 
         <h3>Группа «Браво» (10 человек): мобильность, фланги и ресурсы</h3>
-        <p>Отвечает за Врата миграции, Алхимические мастерские и сбор трав — обеспечивает тыл и не даёт врагу переиграть по карте.</p>
+        <p>Отвечает за Врата миграции, Алхимические мастерские и сбор трав — обеспечивает тыл и не даёт врагу переиграть по карте. <strong>Отдельного лидера нет</strong> — координация через <span class="player-name" data-player="pl1">adom</span>; старший по уровню в группе — <span class="player-name" data-player="pl12">Aanutka89</span>.</p>
 
         <div class="table-responsive">
             <table>
                 <thead>
-                    <tr>
-                        <th>Роль</th>
-                        <th>Кол-во</th>
-                        <th>Состав</th>
-                        <th>Задача и позиция</th>
-                    </tr>
+                    <tr><th>Роль</th><th>Кол-во</th><th>Состав</th><th>Задача и позиция</th></tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td><strong>Лидер группы (R4)</strong></td>
-                        <td>1</td>
-                        <td><span class="player-name" data-player="pl11">SharlottaSha</span></td>
-                        <td>Координирует «Браво», следит за появлением лагерей с травами и угрозами на флангах.</td>
-                    </tr>
-                    <tr>
                         <td><strong>Захватчики Врат миграции</strong></td>
                         <td>2</td>
-                        <td><span class="player-name" data-player="pl12">FrostmourneV2</span>, <span class="player-name" data-player="pl13">Aanutka89</span></td>
-                        <td>Приоритет №1 группы: захватывают Врата в первые минуты и удерживают их.</td>
+                        <td><span class="player-name" data-player="pl11">Gaber</span> <span class="level-badge">5.98</span>, <span class="player-name" data-player="pl12">Aanutka89</span> <span class="level-badge">8.1</span></td>
+                        <td>Приоритет №1 группы: захватывают Врата в первые минуты и удерживают их. Aanutka89 держит связь с adom.</td>
                     </tr>
                     <tr>
                         <td><strong>Контроль мастерских</strong></td>
                         <td>2</td>
-                        <td><span class="player-name" data-player="pl14">artemsaibel</span>, <span class="player-name" data-player="pl15">YanaYa</span></td>
+                        <td><span class="player-name" data-player="pl13">LAPYlllKA</span> <span class="level-badge">5.8</span>, <span class="player-name" data-player="pl14">YanaYa</span> <span class="level-badge">6.3</span></td>
                         <td>Держат Алхимическую мастерскую у своего входа — стабильный источник очков и «якорь».</td>
                     </tr>
                     <tr>
                         <td><strong>Сборщики трав (с 13-й минуты)</strong></td>
                         <td>3</td>
-                        <td><span class="player-name" data-player="pl16">Defibrillator360</span>, <span class="player-name" data-player="pl17">Graber</span>, <span class="player-name" data-player="pl18">TheMadDoctor26</span></td>
+                        <td><span class="player-name" data-player="pl15">Сарториус</span> <span class="level-badge">5.31</span>, <span class="player-name" data-player="pl16">TheMadDoctor26</span> <span class="level-badge">5.4</span>, <span class="player-name" data-player="pl17">MrKritik</span> <span class="level-badge">5.3</span></td>
                         <td>Когда появляются лагеря с травами, идут туда и приносят очки без прямого боя.</td>
                     </tr>
                     <tr>
                         <td><strong>Фланговые рейдеры</strong></td>
-                        <td>2</td>
-                        <td><span class="player-name" data-player="pl19">LAPYlllKA</span>, <span class="player-name" data-player="pl20">Mara19Dr</span></td>
+                        <td>3</td>
+                        <td><span class="player-name" data-player="pl18">Amik99</span> <span class="level-badge">5.8</span>, <span class="player-name" data-player="pl19">Ninyka</span> <span class="level-badge">6.4</span>, <span class="player-name" data-player="pl20">FrostmourneV2</span> <span class="level-badge">5.7</span></td>
                         <td>Атакуют вражеские мастерские или лечебные палатки, если основные силы врага ушли.</td>
                     </tr>
                 </tbody>
@@ -642,145 +469,428 @@
     </div>
 
     <!-- ═══════════════════════════════════════════════════════
-         РАЗДЕЛ 8: Индивидуальная тактика
+         РАЗДЕЛ 8: Приоритеты игроков 1-2-3 по фазам
     ═══════════════════════════════════════════════════════ -->
     <div class="card">
-        <h2>👤 Индивидуальная тактика по игрокам</h2>
-        <p>Подробные инструкции для каждого участника на случай активной атаки противника.</p>
+        <h2>👤 Приоритеты игроков: захват и удержание (1–2–3)</h2>
+        <p>Инструкции объединены по ролям, чтобы не дублировать текст. Для каждого игрока расписаны приоритеты по фазам: что делать в первую, вторую и третью очередь.</p>
 
-        <h3>«Альфа» — центр, Обсерватория и подготовка Замка</h3>
+        <h3>«Альфа» — центр, Обсерватория и Замок</h3>
 
-        <div class="phase-box alpha">
-            <h3><span class="player-name" data-player="pl1">adom</span> — лидер «Альфы»</h3>
-            <p><strong>При активной атаке:</strong> оценивает, куда враг вложил основные силы. Если враг давит на Обсерваторию — отправляет туда ротацию или одного штурмовика.</p>
-        </div>
-
-        <div class="phase-box alpha">
-            <h3>Тяжёлые штурмовики: <span class="player-name" data-player="pl2">LFendeR</span>, <span class="player-name" data-player="pl3">Vadyxa</span>, <span class="player-name" data-player="pl4">Ольгинья</span>, <span class="player-name" data-player="pl5">faker2k</span></h3>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li>если враг атакует Замок рано — занимают оборону только против равного или слабого противника; против сильного — отходят и ждут сбора;</li>
-                <li>если враг перевложился в Обсерваторию или Врата — один-два штурмовика могут нанести встречный удар, но основная группа не распыляется;</li>
-                <li><span class="player-name" data-player="pl2">LFendeR</span> как самый высокий уровень может временно вести локальную оборону, если <span class="player-name" data-player="pl1">adom</span> занят другим направлением;</li>
-                <li><span class="player-name" data-player="pl5">faker2k</span> действует за старшими, не вступает в одиночные проигрышные бои.</li>
-            </ul>
-        </div>
-
-        <div class="phase-box alpha">
-            <h3>Защитники Обсерватории: <span class="player-name" data-player="pl6">kittt777</span> , <span class="player-name" data-player="pl7">Djonny98</span> </h3>
-            <p><strong>До 10-й минуты:</strong> Обсерватория — приоритет №1 на 1-й минуте.</p>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li><span class="player-name" data-player="pl6">kittt777</span> оценивает силы врага. Если атака слабая — удерживает точку. Если сильная — отходит к Замку/ротации, сообщает <span class="player-name" data-player="pl1">adom</span>, не гибнет в обороне.</li>
-                <li><span class="player-name" data-player="pl7">Djonny98</span> — заранее простая установка: при явно превосходящем враге не защищаться в одиночку, уходить к Замку или к мастерской, где есть союзники. Если враг слабый — держать Обсерваторию.</li>
-            </ul>
-        </div>
-
-        <div class="phase-box alpha">
-            <h3>Ротация / поддержка: <span class="player-name" data-player="pl8">ЧумаВой</span>, <span class="player-name" data-player="pl9">Anchorro</span>, <span class="player-name" data-player="pl10">Murchik-mur-mur</span> </h3>
-            <p><strong>До 10-й минуты:</strong> «пожарная команда».</p>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li>если враг давит на Обсерваторию — один игрок идёт на помощь <span class="player-name" data-player="pl6">kittt777</span>/<span class="player-name" data-player="pl7">Djonny98</span>;</li>
-                <li>если враг атакует Врата — один помогает «Браво», но не все трое;</li>
-                <li>главное — не стоять без дела и не отдавать точки бесплатно, но и не кормить врага войсками.</li>
-            </ul>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr><th>Игрок</th><th>0–10 мин</th><th>10–13 мин</th><th>13–30 мин</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl1">adom</span></strong> <span class="level-badge">9.8</span><br><span class="role-note">Лидер «Альфы»</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Координировать захват Обсерватории и Врат.</li>
+                            <li>Следить, чтобы мастерские были заняты.</li>
+                            <li>Готовить штурмовую группу к Замку.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Лично вести штурм Замка.</li>
+                            <li>Оставить 2–3 защитников на Замке.</li>
+                            <li>Реагировать на угрозы Обсерватории/Вратам.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Замок.</li>
+                            <li>Держать Обсерваторию.</li>
+                            <li>Направлять ротацию в самое горячее место.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl2">Vadyxa</span></strong> <span class="level-badge">5.85</span><br><span class="role-note">Тяжёлый штурмовик</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Давить центральные точки врага.</li>
+                            <li>Не распыляться, беречь войска к Замку.</li>
+                            <li>Помогать Обсерватории/Вратам при нужде.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Штурмовать Замок.</li>
+                            <li>Ломать защиту и удерживать.</li>
+                            <li>2–3 остаются защитниками, остальные контратакуют.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Замок (мин. 2–3 защитника).</li>
+                            <li>Отбивать попытки врага вернуть Замок.</li>
+                            <li>Помогать Обсерватории при угрозе.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl3">Tihyi</span></strong> <span class="level-badge">8.7</span><br><span class="role-note">Тяжёлый штурмовик (ударное ядро)</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Давить центральные точки врага.</li>
+                            <li>Не распыляться, беречь войска к Замку.</li>
+                            <li>Помогать Обсерватории/Вратам при нужде.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Штурмовать Замок в первой волне.</li>
+                            <li>Ломать защиту и удерживать.</li>
+                            <li>2–3 остаются защитниками, остальные контратакуют.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Замок (мин. 2–3 защитника).</li>
+                            <li>Отбивать попытки врага вернуть Замок.</li>
+                            <li>Помогать Обсерватории при угрозе.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl4">faker2k</span></strong> <span class="level-badge">9.9</span><br><span class="role-note">Тяжёлый штурмовик (ударное ядро)</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Давить центральные точки врага.</li>
+                            <li>Не распыляться, беречь войска к Замку.</li>
+                            <li>Помогать Обсерватории/Вратам при нужде.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Штурмовать Замок в первой волне.</li>
+                            <li>Ломать защиту и удерживать.</li>
+                            <li>2–3 остаются защитниками, остальные контратакуют.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Замок (мин. 2–3 защитника).</li>
+                            <li>Отбивать попытки врага вернуть Замок.</li>
+                            <li>Помогать Обсерватории при угрозе.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl5">Aleks026</span></strong> <span class="level-badge">6.6</span><br><span class="role-note">Тяжёлый штурмовик</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Давить центральные точки врага.</li>
+                            <li>Не распыляться, беречь войска к Замку.</li>
+                            <li>Помогать Обсерватории/Вратам при нужде.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Штурмовать Замок.</li>
+                            <li>Ломать защиту и удерживать.</li>
+                            <li>2–3 остаются защитниками, остальные контратакуют.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Замок (мин. 2–3 защитника).</li>
+                            <li>Отбивать попытки врага вернуть Замок.</li>
+                            <li>Помогать Обсерватории при угрозе.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl6">kittt777</span></strong> <span class="level-badge">7.1</span><br><span class="role-note">Защитник Обсерватории</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Захватить Обсерваторию на 0–1 мин.</li>
+                            <li>Удерживать точку.</li>
+                            <li>При сильном враге — отойти к Замку и сообщить adom.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Обсерваторию.</li>
+                            <li>При натиске — отходить к союзникам, не гибнуть.</li>
+                            <li>При возможности — помочь Замку.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Обсерваторию.</li>
+                            <li>При перегрузе — отойти.</li>
+                            <li>При потере — усилить Замок.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl7">Defibrillator360</span></strong> <span class="level-badge">6.41</span><br><span class="role-note">Защитник Обсерватории</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Захватить Обсерваторию на 0–1 мин.</li>
+                            <li>Удерживать точку.</li>
+                            <li>При сильном враге — отойти к Замку и сообщить adom.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Обсерваторию.</li>
+                            <li>При натиске — отходить к союзникам, не гибнуть.</li>
+                            <li>При возможности — помочь Замку.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Обсерваторию.</li>
+                            <li>При перегрузе — отойти.</li>
+                            <li>При потере — усилить Замок.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl8">Masia78</span></strong> <span class="level-badge">5.7</span><br><span class="role-note">Ротация / поддержка</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>«Пожарная команда» — помочь там, где горячее.</li>
+                            <li>Не стоять без дела.</li>
+                            <li>Не кормить врага войсками.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Поддержать штурм Замка.</li>
+                            <li>Один может взять Реликвии, если свободен.</li>
+                            <li>Прикрывать фланги.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Усиливать Замок/Обсерваторию.</li>
+                            <li>Прикрывать сборщиков трав.</li>
+                            <li>Отбивать рейды.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl9">Bogdan11Rus</span></strong> <span class="level-badge">7.45</span><br><span class="role-note">Ротация / поддержка</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>«Пожарная команда» — помочь там, где горячее.</li>
+                            <li>Не стоять без дела.</li>
+                            <li>Не кормить врага войсками.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Поддержать штурм Замка.</li>
+                            <li>Один может взять Реликвии, если свободен.</li>
+                            <li>Прикрывать фланги.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Усиливать Замок/Обсерваторию.</li>
+                            <li>Прикрывать сборщиков трав.</li>
+                            <li>Отбивать рейды.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl10">Murchik-mur-mur</span></strong> <span class="level-badge">6.2</span><br><span class="role-note">Ротация / поддержка</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>«Пожарная команда» — помочь там, где горячее.</li>
+                            <li>Не стоять без дела.</li>
+                            <li>Не кормить врага войсками.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Поддержать штурм Замка.</li>
+                            <li>Один может взять Реликвии, если свободен.</li>
+                            <li>Прикрывать фланги.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Усиливать Замок/Обсерваторию.</li>
+                            <li>Прикрывать сборщиков трав.</li>
+                            <li>Отбивать рейды.</li>
+                        </ol></td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
 
         <h3>«Браво» — Врата, мастерские, фланги</h3>
 
-        <div class="phase-box bravo">
-            <h3><span class="player-name" data-player="pl11">SharlottaSha</span> — лидер «Браво»</h3>
-            <p><strong>До 10-й минуты:</strong> координирует Врата миграции, свои мастерские и фланги.</p>
-            <p><strong>При активной атаке:</strong> решает, куда перебросить силы. Если враг активно давит на Замок — отправляет <span class="player-name" data-player="pl19">LAPYlllKA</span> и <span class="player-name" data-player="pl20">Mara19Dr</span> в центр на помощь «Альфе». Если враг атакует Врата — усиливает <span class="player-name" data-player="pl12">FrostmourneV2</span>/<span class="player-name" data-player="pl13">Aanutka89</span> только при реальной возможности отбить; иначе приказывает отойти. Не даёт «Браво» распылиться на второстепенные точки.</p>
-        </div>
-
-        <div class="phase-box bravo">
-            <h3>Захватчики Врат миграции: <span class="player-name" data-player="pl12">FrostmourneV2</span> , <span class="player-name" data-player="pl13">Aanutka89</span> </h3>
-            <p><strong>До 10-й минуты:</strong> захватить Врата в первые минуты и удерживать.</p>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li>если враг пришёл малыми силами — отбивают и держат Врата;</li>
-                <li>если враг пришёл крупными силами — не гибнут на Вратах, отходят к мастерским/Замку, сообщают <span class="player-name" data-player="pl11">SharlottaSha</span>;</li>
-                <li>Врата важны для мобильности, но до 10-й минуты потеря войск на Вратах дороже, чем временная потеря точки.</li>
-            </ul>
-        </div>
-
-        <div class="phase-box bravo">
-            <h3>Контроль мастерских: <span class="player-name" data-player="pl14">artemsaibel</span>, <span class="player-name" data-player="pl15">YanaYa</span></h3>
-            <p><strong>До 10-й минуты:</strong> держат Алхимическую мастерскую у своего входа — это стабильные очки.</p>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li><span class="player-name" data-player="pl14">artemsaibel</span> оценивает: слабый налёт — отбить, сильный — снять защиту и отойти;</li>
-                <li><span class="player-name" data-player="pl15">YanaYa</span> действует рядом, не остаётся в одиночку;</li>
-                <li>если мастерская в безопасности, один из них может точечно помочь на Вратах или у Обсерватории, но не оба сразу.</li>
-            </ul>
-        </div>
-
-        <div class="phase-box bravo">
-            <h3>Сборщики трав: <span class="player-name" data-player="pl16">Defibrillator360</span> , <span class="player-name" data-player="pl17">Graber</span> , <span class="player-name" data-player="pl18">TheMadDoctor26</span> </h3>
-            <p><strong>До 10-й минуты:</strong> вспомогательная роль, до 13-й минуты сбор трав ещё не главный приоритет.</p>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li>не защищают точки в одиночку;</li>
-                <li><span class="player-name" data-player="pl16">Defibrillator360</span> — при сильной атаке сразу отходит к союзникам/Замку, не пытается героически держать точку;</li>
-                <li><span class="player-name" data-player="pl17">Graber</span> и <span class="player-name" data-player="pl18">TheMadDoctor26</span> могут подстраховать Обсерваторию или мастерскую только если это безопасно и есть союзники рядом;</li>
-                <li>главное — не потерять этих игроков до 13-й минуты, когда им выходить на травы.</li>
-            </ul>
-        </div>
-
-        <div class="phase-box bravo">
-            <h3>Фланговые рейдеры: <span class="player-name" data-player="pl19">LAPYlllKA</span> , <span class="player-name" data-player="pl20">Mara19Dr</span> </h3>
-            <p><strong>До 10-й минуты:</strong> после Врат и мастерских работают по флангам.</p>
-            <p><strong>При активной атаке:</strong></p>
-            <ul>
-                <li>если враг стягивает основные силы к Замку — по тактике немедленно идут на помощь «Альфе» в центр, это их ключевая задача при активном натиске;</li>
-                <li>если враг атакует фланг «Браво» — отбивают только слабого противника; против сильного — уходят в рейд по тылам врага, чтобы отвлечь его силы;</li>
-                <li>не застревают в бою за второстепенную точку, если горит Замок или Обсерватория.</li>
-            </ul>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr><th>Игрок</th><th>0–10 мин</th><th>10–13 мин</th><th>13–30 мин</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl11">Gaber</span></strong> <span class="level-badge">5.98</span><br><span class="role-note">Захватчик Врат</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Захватить Врата на 0–2 мин.</li>
+                            <li>Удерживать Врата.</li>
+                            <li>При сильном враге — отойти, сообщить adom.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Врата.</li>
+                            <li>При давлении на Замок — один помогает центру.</li>
+                            <li>Не гибнуть на Вратах.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Врата, если безопасно.</li>
+                            <li>Помогать Замку.</li>
+                            <li>Прикрывать сборщиков трав.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl12">Aanutka89</span></strong> <span class="level-badge">8.1</span><br><span class="role-note">Захватчик Врат, связь с «Альфой»</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Захватить Врата на 0–2 мин.</li>
+                            <li>Удерживать Врата.</li>
+                            <li>При сильном враге — отойти, сообщить adom.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Врата и держать связь с adom.</li>
+                            <li>При давлении на Замок — передать приказ рейдерам идти в центр.</li>
+                            <li>Не гибнуть на Вратах.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать Врата, если безопасно.</li>
+                            <li>Помогать Замку.</li>
+                            <li>Прикрывать сборщиков трав.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl13">LAPYlllKA</span></strong> <span class="level-badge">5.8</span><br><span class="role-note">Контроль мастерских</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать мастерскую у своего входа.</li>
+                            <li>Отбивать слабые налёты.</li>
+                            <li>При сильном — снять защиту и отойти.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать мастерскую.</li>
+                            <li>Один может помочь на Вратах/Обсерватории.</li>
+                            <li>Не уходить обоим сразу.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать мастерскую.</li>
+                            <li>Помогать Замку, если безопасно.</li>
+                            <li>Прикрывать травы.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl14">YanaYa</span></strong> <span class="level-badge">6.3</span><br><span class="role-note">Контроль мастерских</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать мастерскую у своего входа.</li>
+                            <li>Отбивать слабые налёты.</li>
+                            <li>При сильном — снять защиту и отойти.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать мастерскую.</li>
+                            <li>Один может помочь на Вратах/Обсерватории.</li>
+                            <li>Не уходить обоим сразу.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Держать мастерскую.</li>
+                            <li>Помогать Замку, если безопасно.</li>
+                            <li>Прикрывать травы.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl15">Сарториус</span></strong> <span class="level-badge">5.31</span><br><span class="role-note">Сборщик трав</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Вспомогательная роль.</li>
+                            <li>Не защищать точки в одиночку.</li>
+                            <li>Держаться рядом с союзниками.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Готовиться к травам.</li>
+                            <li>Помогать там, где безопасно.</li>
+                            <li>Не терять войска до 13-й минуты.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Идти на лагеря с травами.</li>
+                            <li>Собирать очки.</li>
+                            <li>При атаке — отходить, не защищаться в одиночку.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl16">TheMadDoctor26</span></strong> <span class="level-badge">5.4</span><br><span class="role-note">Сборщик трав</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Вспомогательная роль.</li>
+                            <li>Не защищать точки в одиночку.</li>
+                            <li>Держаться рядом с союзниками.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Готовиться к травам.</li>
+                            <li>Помогать там, где безопасно.</li>
+                            <li>Не терять войска до 13-й минуты.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Идти на лагеря с травами.</li>
+                            <li>Собирать очки.</li>
+                            <li>При атаке — отходить, не защищаться в одиночку.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl17">MrKritik</span></strong> <span class="level-badge">5.3</span><br><span class="role-note">Сборщик трав</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>Вспомогательная роль.</li>
+                            <li>Не защищать точки в одиночку.</li>
+                            <li>Держаться рядом с союзниками.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Готовиться к травам.</li>
+                            <li>Помогать там, где безопасно.</li>
+                            <li>Не терять войска до 13-й минуты.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Идти на лагеря с травами.</li>
+                            <li>Собирать очки.</li>
+                            <li>При атаке — отходить, не защищаться в одиночку.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl18">Amik99</span></strong> <span class="level-badge">5.8</span><br><span class="role-note">Фланговый рейдер</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>После Врат/мастерских — работать по флангам.</li>
+                            <li>Рейдить мастерские/палатки врага.</li>
+                            <li>Не застревать на второстепенных точках.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>При давлении врага на Замок — идти на помощь «Альфе» в центр.</li>
+                            <li>Иначе — рейд по тылам врага.</li>
+                            <li>Не драться за второстепенные точки.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Продолжать рейды.</li>
+                            <li>Помогать Замку при нужде.</li>
+                            <li>Мешать сбору трав у врага.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl19">Ninyka</span></strong> <span class="level-badge">6.4</span><br><span class="role-note">Фланговый рейдер</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>После Врат/мастерских — работать по флангам.</li>
+                            <li>Рейдить мастерские/палатки врага.</li>
+                            <li>Не застревать на второстепенных точках.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>При давлении врага на Замок — идти на помощь «Альфе» в центр.</li>
+                            <li>Иначе — рейд по тылам врага.</li>
+                            <li>Не драться за второстепенные точки.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Продолжать рейды.</li>
+                            <li>Помогать Замку при нужде.</li>
+                            <li>Мешать сбору трав у врага.</li>
+                        </ol></td>
+                    </tr>
+                    <tr>
+                        <td><strong><span class="player-name" data-player="pl20">FrostmourneV2</span></strong> <span class="level-badge">5.7</span><br><span class="role-note">Фланговый рейдер</span></td>
+                        <td class="priority-cell"><ol>
+                            <li>После Врат/мастерских — работать по флангам.</li>
+                            <li>Рейдить мастерские/палатки врага.</li>
+                            <li>Не застревать на второстепенных точках.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>При давлении врага на Замок — идти на помощь «Альфе» в центр.</li>
+                            <li>Иначе — рейд по тылам врага.</li>
+                            <li>Не драться за второстепенные точки.</li>
+                        </ol></td>
+                        <td class="priority-cell"><ol>
+                            <li>Продолжать рейды.</li>
+                            <li>Помогать Замку при нужде.</li>
+                            <li>Мешать сбору трав у врага.</li>
+                        </ol></td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
     </div>
 
-    <!-- Важное примечание -->
-    <div class="important-note">
-        <h3 style="margin-top: 0; color: var(--accent-purple);">⚠️ Важное примечание по тактике</h3>
-        <p style="margin-bottom: 0;">Такое распределение не означает, что «Альфа» никогда не помогает «Браво». Лидеры групп должны постоянно быть на связи. Например, если «Браво» видит, что враг стягивает все силы к Замку, их фланговые рейдеры должны немедленно переключиться на помощь «Альфе» в центре. <strong>Гибкость и скорость реакции здесь важнее, чем строгое следование ролям.</strong></p>
-    </div>
-
-    <!-- Финальная инфографика -->
-    <div class="card">
-        <h2 style="border-color: var(--accent-gold);">💡 Сводный гайд по событию</h2>
-        <img src="3.jpg" style="width:100%; border-radius:8px;" alt="...">
-    </div>
+   
+   
 
     <!-- ═══════════════════════════════════════════════════════
          РАЗДЕЛ 9: Участники (editable)
     ═══════════════════════════════════════════════════════ -->
     <div class="card" id="participants">
         <h2>✏️ Участники</h2>
-        <p class="participant-hint">Измените имя в поле — и оно мгновенно обновится во всём тексте выше (в таблицах, поминутном плане и индивидуальной тактике).</p>
+        <p class="participant-hint">Измените имя в поле — и оно мгновенно обновится во всём тексте выше (в таблицах, поминутном плане и приоритетах).</p>
 
-        <h3 style="color: var(--accent-gold); margin-top: 1rem;">Группа «Альфа»</h3>
+        <h3 style="color: var(--accent-gold); margin-top: 1rem;">Группа А</h3>
         <div class="participants-grid">
             <div class="input-group">
-                <label>Лидер «Альфы»</label>
+                <label>Лидер группы</label>
                 <input type="text" class="player-input" data-player="pl1" value="adom" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Штурмовик</label>
-                <input type="text" class="player-input" data-player="pl2" value="LFendeR" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl2" value="Vadyxa" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Штурмовик</label>
-                <input type="text" class="player-input" data-player="pl3" value="Vadyxa" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl3" value="Tihyi" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Штурмовик</label>
-                <input type="text" class="player-input" data-player="pl4" value="Ольгинья" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl4" value="faker2k" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Штурмовик</label>
-                <input type="text" class="player-input" data-player="pl5" value="faker2k" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl5" value="Aleks026" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Защитник Обсерватории</label>
@@ -788,15 +898,15 @@
             </div>
             <div class="input-group">
                 <label>Защитник Обсерватории</label>
-                <input type="text" class="player-input" data-player="pl7" value="Djonny98" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl7" value="Defibrillator360" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Ротация / поддержка</label>
-                <input type="text" class="player-input" data-player="pl8" value="ЧумаВой" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl8" value="Masia78" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Ротация / поддержка</label>
-                <input type="text" class="player-input" data-player="pl9" value="Anchorro" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl9" value="Bogdan11Rus" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Ротация / поддержка</label>
@@ -804,47 +914,47 @@
             </div>
         </div>
 
-        <h3 style="color: var(--accent-purple); margin-top: 1.5rem;">Группа «Браво»</h3>
+     
         <div class="participants-grid">
             <div class="input-group">
-                <label>Лидер «Браво»</label>
-                <input type="text" class="player-input" data-player="pl11" value="SharlottaSha" placeholder="Имя...">
+                <label>Захватчик Врат</label>
+                <input type="text" class="player-input" data-player="pl11" value="Gaber" placeholder="Имя...">
             </div>
             <div class="input-group">
-                <label>Захватчик Врат</label>
-                <input type="text" class="player-input" data-player="pl12" value="FrostmourneV2" placeholder="Имя...">
-            </div>
-            <div class="input-group">
-                <label>Захватчик Врат</label>
-                <input type="text" class="player-input" data-player="pl13" value="Aanutka89" placeholder="Имя...">
+                <label>Захватчик Врат / связь</label>
+                <input type="text" class="player-input" data-player="pl12" value="Aanutka89" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Контроль мастерских</label>
-                <input type="text" class="player-input" data-player="pl14" value="artemsaibel" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl13" value="LAPYlllKA" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Контроль мастерских</label>
-                <input type="text" class="player-input" data-player="pl15" value="YanaYa" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl14" value="YanaYa" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Сборщик трав</label>
-                <input type="text" class="player-input" data-player="pl16" value="Defibrillator360" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl15" value="Сарториус" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Сборщик трав</label>
-                <input type="text" class="player-input" data-player="pl17" value="Graber" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl16" value="TheMadDoctor26" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Сборщик трав</label>
-                <input type="text" class="player-input" data-player="pl18" value="TheMadDoctor26" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl17" value="MrKritik" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Фланговый рейдер</label>
-                <input type="text" class="player-input" data-player="pl19" value="LAPYlllKA" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl18" value="Amik99" placeholder="Имя...">
             </div>
             <div class="input-group">
                 <label>Фланговый рейдер</label>
-                <input type="text" class="player-input" data-player="pl20" value="Mara19Dr" placeholder="Имя...">
+                <input type="text" class="player-input" data-player="pl19" value="Ninyka" placeholder="Имя...">
+            </div>
+            <div class="input-group">
+                <label>Фланговый рейдер</label>
+                <input type="text" class="player-input" data-player="pl20" value="FrostmourneV2" placeholder="Имя...">
             </div>
         </div>
 
@@ -859,42 +969,41 @@
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════
-     JavaScript — универсальный механизм синхронизации имён
+     JavaScript — синхронизация имён
 ═══════════════════════════════════════════════════════════ -->
 <script>
 (function () {
     'use strict';
 
     // ═══════════════════════════════════════════════════════════
-    // 1. ЦЕНТРАЛЬНЫЙ РЕЕСТР ИГРОКОВ — единственный источник правды
-    //    id (используется в data-player="...") → дефолтное имя
+    // 1. ЦЕНТРАЛЬНЫЙ РЕЕСТР ИГРОКОВ
     // ═══════════════════════════════════════════════════════════
     const PLAYERS = {
         // ── Альфа ──
-        pl1:  'adom',              // Лидер «Альфы»
-        pl2:  'Ма Dama',           // Штурмовик
-        pl3:  'Vadyxa',            // Штурмовик
-        pl4:  'Tihyi',          // Штурмовик
-        pl5:  'faker2k',           // Штурмовик
-        pl6:  'kittt777',          // Защитник Обсерватории
-        pl7:  'Defibrillator360',          // Защитник Обсерватории
-        pl8:  'Mara19Dr',           // Ротация / поддержка
-        pl9:  'Bogdan42',          // Ротация / поддержка
-        pl10: 'Murchik-mur-mur',   // Ротация / поддержка
-        // ── Браво ──
-        pl11: 'SharlottaSha',      // Лидер «Браво»
-        pl12: 'Gaber',     // Захватчик Врат
-        pl13: 'Aanutka89',         // Захватчик Врат
-        pl14: 'LAPYlllKA',       // Контроль мастерских
-        pl15: 'YanaYa',            // Контроль мастерских
-        pl16: 'Сарториус',  // Сборщик трав
-        pl17: 'FrostmourneV2',            // Сборщик трав
-        pl18: 'TheMadDoctor26',    // Сборщик трав
-        pl19: 'Ольгинья',         // Фланговый рейдер
-        pl20: 'MrKritik'           // Фланговый рейдер
+        pl1:  'adom',              // Лидер «Альфы» (9.8)
+        pl2:  'Vadyxa',            // Штурмовик (5.85)
+        pl3:  'Tihyi',             // Штурмовик (8.7)
+        pl4:  'faker2k',           // Штурмовик (9.9)
+        pl5:  'Aleks026',          // Штурмовик (6.6)
+        pl6:  'kittt777',          // Защитник Обсерватории (7.1)
+        pl7:  'Defibrillator360',  // Защитник Обсерватории (6.41)
+        pl8:  'Masia78',           // Ротация / поддержка (5.7)
+        pl9:  'Bogdan11Rus',       // Ротация / поддержка (7.45)
+        pl10: 'Murchik-mur-mur',   // Ротация / поддержка (6.2)
+        // ── Браво (без отдельного лидера) ──
+        pl11: 'Gaber',             // Захватчик Врат (5.98)
+        pl12: 'Aanutka89',         // Захватчик Врат / связь (8.1)
+        pl13: 'LAPYlllKA',         // Контроль мастерских (5.8)
+        pl14: 'YanaYa',            // Контроль мастерских (6.3)
+        pl15: 'Сарториус',         // Сборщик трав (5.31)
+        pl16: 'TheMadDoctor26',    // Сборщик трав (5.4)
+        pl17: 'MrKritik',          // Сборщик трав (5.3)
+        pl18: 'Amik99',            // Фланговый рейдер (5.8)
+        pl19: 'Ninyka',            // Фланговый рейдер (6.4)
+        pl20: 'FrostmourneV2'      // Фланговый рейдер (5.7)
     };
 
-    const STORAGE_KEY = 'elv2-players-v2';
+    const STORAGE_KEY = 'elv3-players-v1';
 
     // ═══════════════════════════════════════════════════════════
     // 2. ХРАНИЛИЩЕ (localStorage с защитой от ошибок)
@@ -916,12 +1025,11 @@
 
     // ═══════════════════════════════════════════════════════════
     // 3. ПРИМЕНЕНИЕ ЗНАЧЕНИЯ ВО ВСЕХ МЕСТАХ ТЕКСТА
-    //    Ищем [data-player="id"], но НЕ трогаем input
     // ═══════════════════════════════════════════════════════════
     function applyName(id) {
         const value = getValue(id);
         document.querySelectorAll('[data-player]').forEach(function (el) {
-            if (el.tagName === 'INPUT') return;      // важно: пропускаем поля ввода
+            if (el.tagName === 'INPUT') return;
             if (el.dataset.player === id) {
                 el.textContent = value;
             }
@@ -948,7 +1056,7 @@
             input.addEventListener('input', function () {
                 const val = this.value;
                 if (val.trim() === '') {
-                    delete saved[id];                // пусто → показываем дефолт
+                    delete saved[id];
                 } else {
                     saved[id] = val;
                 }
@@ -956,7 +1064,6 @@
                 persist();
             });
 
-            // Если ушли из поля пустым — восстановить дефолт
             input.addEventListener('blur', function () {
                 if (this.value.trim() === '') {
                     this.value = PLAYERS[id];
@@ -995,11 +1102,10 @@
     initInputs();
     initResetButton();
 
-    // Публичный API для консоли / отладки
     window.Players = {
-        get:      getValue,
-        getAll:   function () { return Object.assign({}, PLAYERS, saved); },
-        reset:    resetAll
+        get:    getValue,
+        getAll: function () { return Object.assign({}, PLAYERS, saved); },
+        reset:  resetAll
     };
 })();
 </script>
